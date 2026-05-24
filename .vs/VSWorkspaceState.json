@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.idea",
+    "\\account",
+    "\\category",
+    "\\management",
+    "\\static",
+    "\\static\\admin",
+    "\\templates",
+    "\\Types",
+    "\\User"
+  ],
+  "PreviewInSolutionExplorer": false
+}
